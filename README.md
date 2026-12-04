@@ -10,7 +10,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox&logoColor=white)](https://jyothir-369.github.io/BJR/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox&logoColor=white)](https://voice-first-3d-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhogi-jyothir-raghavalu/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jyothir-369)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/jyothir-369/)
@@ -146,7 +146,7 @@ I use open source to learn by building, share practical implementations, and mak
 
 | Platform | Link |
 |----------|------|
-| 🌐 Portfolio | [jyothir-369.github.io/BJR](https://jyothir-369.github.io/BJR/) |
+| 🌐 Portfolio | [jyothir-369.github.io/BJR](https://voice-first-3d-portfolio.vercel.app/) |
 | 💼 LinkedIn | [bhogi-jyothir-raghavalu](https://www.linkedin.com/in/bhogi-jyothir-raghavalu/) |
 | 💻 GitHub | [jyothir-369](https://github.com/jyothir-369) |
 | 🧩 LeetCode | [jyothir-369](https://leetcode.com/u/jyothir-369/) |
