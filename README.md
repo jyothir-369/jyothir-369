@@ -24,10 +24,11 @@
 
 ## 🧠 About Me
 
-I'm a **Software Engineer** building at the intersection of **AI/ML**, **Data Engineering**, and **Scalable Full-Stack Systems** — with a focus on systems that are technically sound and *socially meaningful*.
+I'm an **AI Engineer** building at the intersection of **AI/ML**, **Data Engineering**, and **Scalable Full-Stack Systems** — with a focus on systems that are technically sound and *socially meaningful*.
 
 My engineering philosophy: **intelligence should be accessible, inclusive, and auditable.**
 
+- 🎓 **LPU** (Lovely Professional University)
 - 🔭 Currently building **Generative AI ecosystems** — multi-agent architectures and RAG pipelines
 - 🧩 Ex **Data Engineer Intern @ flickDone** — automated data validation pipelines, Hindi–Bharati Braille NLP datasets
 - 🏆 **1st Place — Hackathon 2025**
@@ -58,6 +59,7 @@ My engineering philosophy: **intelligence should be accessible, inclusive, and a
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![Open3D](https://img.shields.io/badge/Open3D-4CAF50?style=flat-square&logo=opengl&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logoColor=white)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logoColor=black)
 
 **Vector & Search**
@@ -89,10 +91,10 @@ My engineering philosophy: **intelligence should be accessible, inclusive, and a
 | [🌐 **point-cloud-open3d**](https://github.com/jyothir-369/point-cloud-processing-open3d) | 3D pipeline — voxel filtering, ICP registration, BPA surface reconstruction | `Open3D` `NumPy` `OpenCV` | Computer Vision |
 | [🛰️ **geospatial-segmentation**](https://github.com/jyothir-369/geospatial-deep-learning-segmentation) | Deep learning segmentation on satellite and aerial imagery | `PyTorch` `U-Net` `GDAL` | Geospatial AI |
 | [🚦 **smart-traffic-ai**](https://github.com/jyothir-369/smart-traffic-ai-system) | Real-time traffic management with object detection and adaptive signal control | `YOLOv8` `OpenCV` `FastAPI` | Smart Cities |
-| [📋 **questionnaire-ai**](https://github.com/jyothir-369/questionnaire-ai) | Adaptive LLM-powered questionnaire and Q&A generation engine | `LangChain` `FastAPI` | EdTech AI |
-| [🎯 **sports-odds-ml**](https://github.com/jyothir-369/ai-sports-odds-platform) | ML-driven odds prediction with real-time data ingestion | `scikit-learn` `PostgreSQL` | Predictive ML |
+| [✋ **hoi-recognition**](https://github.com/jyothir-369/hoi-recognition-pipeline) | Real-time hand-object interaction recognition | `YOLO` `MediaPipe` `OpenCV` | Computer Vision |
+| [🧒 **kiddo-learning**](https://github.com/jyothir-369/kiddo-learning-platform) | CPU-first AI learning platform for children with RAG, safety controls and local LLM support | `RAG` `Local LLM` | EdTech AI |
 
-
+---
 
 ## 💼 Experience
 
