@@ -84,7 +84,6 @@ My engineering philosophy: **intelligence should be accessible, inclusive, and a
 | Project | Description | Stack | Domain |
 |---------|-------------|-------|--------|
 | [🩺 **endee_clinical_rag**](https://github.com/jyothir-369/endee_clinical_rag_assistant) | Clinical RAG assistant — auditable LLM reasoning with source traceability over medical documents | `LangChain` `FastAPI` `ChromaDB` | Clinical AI |
-| [🐝 **hive**](https://github.com/jyothir-369/hive) | Multi-agent orchestration — distributed AI workloads, inter-agent communication, async execution | `Python` `Agents` `AsyncIO` | Multi-Agent |
 | [🤖 **CAT.AI**](https://github.com/jyothir-369/CAT.AI) | Conversational AI toolkit — multi-turn dialogue, tool-calling, full agent orchestration | `LangChain` `OpenAI` | Generative AI |
 | [⚖️ **braille-ai-pipeline**](https://github.com/jyothir-369/braille-ai-pipeline) | Hindi–Bharati Braille NLP translation pipeline for visually impaired users | `Transformers` `NLP` | Inclusive AI |
 | [🌐 **point-cloud-open3d**](https://github.com/jyothir-369/point-cloud-processing-open3d) | 3D pipeline — voxel filtering, ICP registration, BPA surface reconstruction | `Open3D` `NumPy` `OpenCV` | Computer Vision |
