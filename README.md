@@ -8,7 +8,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jyothir--369.github.io-7C3AED?style=for-the-badge&logo=firefox&logoColor=white)](https://jyothir-369.github.io/BJR/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jyothir--369.github.io-7C3AED?style=for-the-badge&logo=firefox&logoColor=white)](https://voice-first-3d-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhogi-jyothir-raghavalu)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/BhogiJyothir)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/jyothir-369)
