@@ -1,146 +1,142 @@
+# Jyothir Raghavalu Bhogi
+
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Jyothir%20Raghavalu%20Bhogi&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Data%20Engineer%20%7C%20Full-Stack%20Builder&descAlignY=58&descSize=16)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Jyothir%20Raghavalu%20Bhogi&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Agentic%20AI%20%7C%20Backend%20Systems&descAlignY=58&descSize=16)
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=Building+AI+systems+that+matter.;RAG+%7C+Multi-Agent+%7C+Computer+Vision+%7C+NLP;Research-driven.+Production-focused.+Impact-first.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=7C3AED&center=true&vCenter=true&width=760&lines=Building+practical+AI+applications.;RAG+%7C+AI+Agents+%7C+MCP+%7C+Backend+Engineering;Python-first.+Open-source.+Engineering-focused.)](https://git.io/typing-svg)
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jyothir--369.github.io-7C3AED?style=for-the-badge&logo=firefox&logoColor=white)](https://voice-first-3d-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhogi-jyothir-raghavalu)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/BhogiJyothir)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/jyothir-369)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox&logoColor=white)](https://jyothir-369.github.io/BJR/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhogi-jyothir-raghavalu/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jyothir-369)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/jyothir-369/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jyothirraghavalu369@gmail.com)
 
 <br/>
 
-![Visitor Count](https://komarev.com/ghpvc/?username=jyothir-369&label=Profile+Views&color=7C3AED&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=jyothir-369&label=Profile%20Views&color=7C3AED&style=flat-square)
 
 </div>
 
 ---
 
-## 🧠 About Me
+## 👋 About Me
 
-I'm an **AI Engineer** building at the intersection of **AI/ML**, **Data Engineering**, and **Scalable Full-Stack Systems** — with a focus on systems that are technically sound and *socially meaningful*.
+I'm a **recent Computer Science graduate and AI-focused software engineer** based in Hyderabad, India. I build practical AI applications and backend systems, with hands-on experience across **Generative AI, retrieval-augmented generation (RAG), agent workflows, API development, and data engineering**.
 
-My engineering philosophy: **intelligence should be accessible, inclusive, and auditable.**
+I enjoy taking systems from an idea to a working implementation: designing APIs, integrating LLMs, connecting data stores, writing tests, and documenting technical decisions.
 
-- 🎓 **LPU** (Lovely Professional University)
-- 🔭 Currently building **Generative AI ecosystems** — multi-agent architectures and RAG pipelines
-- 🧩 Ex **Data Engineer Intern @ flickDone** — automated data validation pipelines, Hindi–Bharati Braille NLP datasets
+- 🎓 **B.Tech in Computer Science & Engineering** — Lovely Professional University (2022–2026)
+- 🤖 **AI Intern — Know AI** (June–August 2026): built Python-based GenAI applications, LLM integrations, RAG workflows, and agentic application features.
+- 📊 **Data Engineer Intern — flickDONE** (June–August 2025): developed Python data pipelines and automated data validation for datasets containing 50,000+ records.
 - 🏆 **1st Place — Hackathon 2025**
-- 🌏 Based in **Hyderabad, India** — focused on AI for public service and India-scale impact
-- 💬 Ask me about: `RAG` `Multi-Agent AI` `Vector Databases` `Computer Vision` `NLP`
+- 📍 Hyderabad, India | **Available to join immediately**
+- 💬 Interested in: `AI Engineering` `Agentic AI` `RAG` `MCP` `Python Backend` `Data Engineering`
 
-> *"At the end, everything is static — so build systems that make the dynamic parts count."*
+My focus: building AI systems that are useful, testable, understandable, and reliable.
 
 ---
 
-## 🛠️ Tech Stack
+## 🧰 Technical Skills
 
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-**AI / ML**
+**AI / Generative AI**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![LLMs](https://img.shields.io/badge/LLM_Applications-6C47A8?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-6C47A8?style=flat-square)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Open3D](https://img.shields.io/badge/Open3D-4CAF50?style=flat-square&logo=opengl&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logoColor=black)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-6C47A8?style=flat-square)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
+![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 
-**Vector & Search**
-
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Backend & Infra**
+**Backend, Data & Infrastructure**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Full-Stack Development**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=flat-square)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Stack | Domain |
-|---------|-------------|-------|--------|
-| [🩺 **endee_clinical_rag**](https://github.com/jyothir-369/endee_clinical_rag_assistant) | Clinical RAG assistant — auditable LLM reasoning with source traceability over medical documents | `LangChain` `FastAPI` `ChromaDB` | Clinical AI |
-| [🤖 **CAT.AI**](https://github.com/jyothir-369/CAT.AI) | Conversational AI toolkit — multi-turn dialogue, tool-calling, full agent orchestration | `LangChain` `OpenAI` | Generative AI |
-| [⚖️ **braille-ai-pipeline**](https://github.com/jyothir-369/braille-ai-pipeline) | Hindi–Bharati Braille NLP translation pipeline for visually impaired users | `Transformers` `NLP` | Inclusive AI |
-| [🌐 **point-cloud-open3d**](https://github.com/jyothir-369/point-cloud-processing-open3d) | 3D pipeline — voxel filtering, ICP registration, BPA surface reconstruction | `Open3D` `NumPy` `OpenCV` | Computer Vision |
-| [🛰️ **geospatial-segmentation**](https://github.com/jyothir-369/geospatial-deep-learning-segmentation) | Deep learning segmentation on satellite and aerial imagery | `PyTorch` `U-Net` `GDAL` | Geospatial AI |
-| [🚦 **smart-traffic-ai**](https://github.com/jyothir-369/smart-traffic-ai-system) | Real-time traffic management with object detection and adaptive signal control | `YOLOv8` `OpenCV` `FastAPI` | Smart Cities |
-| [✋ **hoi-recognition**](https://github.com/jyothir-369/hoi-recognition-pipeline) | Real-time hand-object interaction recognition | `YOLO` `MediaPipe` `OpenCV` | Computer Vision |
-| [🧒 **kiddo-learning**](https://github.com/jyothir-369/kiddo-learning-platform) | CPU-first AI learning platform for children with RAG, safety controls and local LLM support | `RAG` `Local LLM` | EdTech AI |
+| Project | What I built | Technologies |
+|---------|--------------|--------------|
+| [**CodeBridge**](https://github.com/jyothir-369/codebridge) | MCP-enabled developer tool connecting AI clients with a local VS Code workspace through an extension and WebSocket relay. Includes project/context tools, OAuth flows, and request validation. | TypeScript, MCP, WebSockets, Cloudflare Workers, Durable Objects, OAuth 2.0 |
+| [**Production-Grade RAG Engine**](https://github.com/jyothir-369/production-grade-rag-engine) · [Live Demo](https://production-rag-ui.onrender.com/) | Built document ingestion, text extraction, chunking, embeddings, vector indexing, semantic retrieval, and source-aware LLM responses. | Python, FastAPI, LangChain, Qdrant, Gemini |
+| [**LangGraph Workflow Orchestrator**](https://github.com/jyothir-369/langgraph-workflow-orchestrator) · [Live Demo](https://langgraph-workflow-orchestrator.onrender.com/) | Implemented stateful agent workflows with conditional routing, parallel execution, iterative refinement, and human-in-the-loop approval. | Python, LangGraph, LangChain, Chainlit |
+| [**Marketplace Order Fulfillment**](https://github.com/jyothir-369/marketplace-order-fulfillment) · [Live Demo](https://marketplace-order-fulfillment-front.vercel.app/) | Developed vendor, product, and order workflows with REST APIs, role-based access control, transactional checkout, inventory concurrency controls, and background processing. | Next.js, TypeScript, NestJS, PostgreSQL, Redis, BullMQ |
+| [**Ledgerly — Multi-Tenant SaaS**](https://github.com/jyothir-369/multi-tenant-saas-invoicing-billing) · [Live Demo](https://multi-tenant-saas-invoicing-billing-six.vercel.app/) | Built invoicing and billing workflows with tenant isolation, JWT authentication, RBAC, payment webhook handling, and idempotent operations. Includes 174 automated tests across 21 suites. | Next.js, TypeScript, NestJS, Prisma, PostgreSQL |
 
 ---
 
 ## 💼 Experience
 
-```
-flickDone                                        Data Engineer Intern
-─────────────────────────────────────────────────────────────────────
-› Engineered automated data validation pipelines from scratch
-› Curated datasets for Hindi–Bharati Braille NLP accessibility pipeline
-› Improved data quality standards across ingestion workflows
-  Stack: Python · NLP · Pipeline Automation · Data Engineering
-```
+### AI Intern — Know AI
+
+**June 2026 – August 2026**
+
+- Developed Python-based AI applications integrating LLM APIs and backend services.
+- Built API integrations and agentic workflows for multi-step application interactions.
+- Implemented RAG workflows using document embeddings, vector databases, semantic search, and contextual retrieval.
+- Integrated structured LLM responses and prompt engineering into application workflows.
+- Improved reliability through input validation, testing, debugging, and error handling.
+
+### Data Engineer Intern — flickDONE
+
+**June 2025 – August 2025**
+
+- Developed Python data pipelines to ingest, process, and validate datasets containing 50,000+ records.
+- Automated data ingestion and validation workflows, reducing manual verification effort by approximately 70%.
+- Worked with AWS-based data workflows, improving processing efficiency by approximately 25%.
+- Optimized PostgreSQL and MySQL queries, reducing database query latency by approximately 25%.
+- Supported Hindi–Bharati Braille NLP dataset workflows and data quality improvements.
 
 ---
 
-## 🏆 Achievements
+## 🏆 Achievement
 
-| | Achievement | Year |
-|--|-------------|------|
-| 🥇 | **1st Place — Hackathon 2025** | 2025 |
-| ♿ | **Hindi–Bharati Braille NLP Pipeline** — assistive tech for visually impaired | 2024 |
+- 🥇 **1st Place — Hackathon 2025**
 
 ---
 
-## 🔨 Currently Building
+## 🔭 Current Engineering Interests
 
-```python
-current_focus = {
-    "primary"    : ["Multi-agent AI with memory and tool-use",
-                    "Scalable RAG pipelines for domain-specific corpora",
-                    "Clinical AI with verifiable reasoning chains"],
-    "researching": ["LLM fine-tuning and RLHF",
-                    "3D scene understanding — NeRF and Gaussian Splatting",
-                    "AI governance for public-sector deployment"],
-    "mission"    : "Build AI that is explainable, auditable, and accessible to all."
-}
-```
+- Agentic AI systems with tool use, state, and memory
+- Reliable RAG pipelines and retrieval quality
+- Model Context Protocol (MCP) and AI developer tooling
+- Python backend services and API engineering
+- Testing, observability, and dependable AI application design
 
 ---
 
-## 🌱 Open Source Philosophy
+## 🌱 Open Source
 
-I treat open source as **infrastructure for shared human progress** — not a side project.
-
-Every repository here is built with three standards: documentation that doesn't assume, code that can be extended, and problems worth solving.
-
-> *"Open source isn't a side project. It's a commitment to shared knowledge."*
+I use open source to learn by building, share practical implementations, and make engineering work easier to inspect and extend. I value clear documentation, reproducible setup instructions, meaningful tests, and honest descriptions of what a project does—and what it does not yet do.
 
 ---
 
@@ -151,19 +147,19 @@ Every repository here is built with three standards: documentation that doesn't 
 | Platform | Link |
 |----------|------|
 | 🌐 Portfolio | [jyothir-369.github.io/BJR](https://jyothir-369.github.io/BJR/) |
-| 💼 LinkedIn | [bhogi-jyothir-raghavalu](https://linkedin.com/in/bhogi-jyothir-raghavalu) |
-| 🐦 Twitter / X | [@BhogiJyothir](https://twitter.com/BhogiJyothir) |
-| 💻 LeetCode | [jyothir-369](https://leetcode.com/u/jyothir-369) |
+| 💼 LinkedIn | [bhogi-jyothir-raghavalu](https://www.linkedin.com/in/bhogi-jyothir-raghavalu/) |
+| 💻 GitHub | [jyothir-369](https://github.com/jyothir-369) |
+| 🧩 LeetCode | [jyothir-369](https://leetcode.com/u/jyothir-369/) |
 | 📧 Email | [jyothirraghavalu369@gmail.com](mailto:jyothirraghavalu369@gmail.com) |
-| 📍 Location | Hyderabad, India 🇮🇳 |
+| 📍 Location | Hyderabad, India |
 
 <br/>
 
-`Open to AI/ML roles` &nbsp;·&nbsp; `Research collaborations` &nbsp;·&nbsp; `Open-source contributions`
+**Open to:** Entry-level AI Engineer · GenAI Engineer · Python Backend Engineer · AI Application Developer
 
 <br/>
 
-*Building systems that are intelligent, explainable, and worth building.*
+*Building practical AI systems with thoughtful engineering.*
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer)
 
